@@ -1,0 +1,1 @@
+I set the cache TTL to zero so nothing could go stale. Nothing is stale now. Nothing loads either.
